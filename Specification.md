@@ -2,12 +2,10 @@
 
 The model for Unsupervised Defect Detection is built as an deep convolution Auto-Encoder.  
 The figure bellow shows a global schematic of the model architecture.
-
-_insert image_
+![global schematic](https://github.com/lovaslin/defect_detection/blob/main/img/AE_schem.png)
 
 The details of the encoding and decoding blocks are shown on the following schematics.
-
-_insert image_
+![blocks schematic](https://github.com/lovaslin/defect_detection/blob/main/img/AE_block_schem.png)
 
 The latent space is given by a final convolution layer with a stride of 2.  
 The latent space is then processed through a transpose convolution layer with stride of 2 before feeding into the first decoding block.
